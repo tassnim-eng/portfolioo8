@@ -1,0 +1,50 @@
+Mon Portfolio Personnel
+
+Présentation
+
+Ce projet a été réalisé dans le cadre du cours Développement Web 1.
+
+C’est un portfolio personnel qui permet de présenter mon profil, mes compétences, mon parcours et quelques projets réalisés pendant mes études.
+
+J’ai choisi un design Dark Élégant, avec des couleurs sombres, des touches de violet et de rose, et quelques animations.
+
+Technologies utilisées
+
+* HTML5 : structure des pages.
+* CSS3 : design, couleurs, animations et responsive.
+* JavaScript : interactions et validation du formulaire.
+
+Les pages du site
+
+* index.html : page d’accueil et présentation.
+* competences.html : mes compétences et mon parcours.
+* realisations.html : présentation de mes projets.
+* contact.html : formulaire de contact.
+
+Mes réalisations
+
+1. Mini site vitrine (HTML / CSS).
+2. Exercices d’algorithmique (Python).
+3. Exercices de logique informatique.
+4. Portfolio personnel (HTML / CSS / JavaScript).
+
+Images et ressources
+
+* Certaines idées de design sont inspirées de Pinterest : https://www.pinterest.com/
+* Certains logos et illustrations peuvent être générés avec des outils d’intelligence artificielle.
+* Les captures d’écran présentent mes propres travaux.
+
+Organisation des fichiers
+
+* css/style.css : fichier de style.
+* js/script.js : code JavaScript.
+* images/ : images et illustrations du site.
+* README.md : présentation du projet.
+
+Auteur
+
+Nom : Tasnim
+
+Formation : Développement Web 1
+
+Année universitaire : 2026-2027

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Mon Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="logo" href="index.html">MON<span>PORTFOLIO</span></a>
+
+    <button class="menu-toggle">☰</button>
+
+    <nav class="nav">
+        <a href="index.htm">Accueil</a>
+        <a href="competences.htm">Compétences</a>
+        <a href="realisations.htm">Réalisations</a>
+        <a class="active" href="contact.htm">Contact</a>
+    </nav>
+
+    <button class="theme-toggle">☼</button>
+</header>
+
+<main class="page-main section-wrap">
+
+    <div class="page-intro">
+        <p class="eyebrow">RESTONS EN CONTACT</p>
+
+        <h1>Parlons de <span>votre idée.</span></h1>
+
+        <p>
+            Vous souhaitez échanger avec moi à propos
+            d'un projet, d'un stage ou d'une collaboration ?
+            Envoyez-moi un message.
+        </p>
+    </div>
+
+    <div class="contact-layout">
+
+        <section class="contact-info">
+
+            <p class="eyebrow">COORDONNÉES</p>
+
+            <h2>Un petit mot<br>fait la différence.</h2>
+
+            <p>
+                Vous pouvez me joindre par e-mail
+                ou retrouver mes profils professionnels.
+            </p>
+
+            <a class="contact-link"
+               href="mailto:votre.email@example.com">
+               tassnimpa@gmail.com ↗
+            </a>
+
+            <p class="contact-link">
+                Djerba Medenine, Tunisie
+            </p>
+
+            <div class="social-links">
+                <a href="#">LinkedIn ↗</a>
+                <a href="#">GitHub ↗</a>
+            </div>
+
+        </section>
+
+        <form class="contact-form" id="contact-form" novalidate>
+
+            <label for="name">Nom et prénom</label>
+
+            <input
+                id="name"
+                name="name"
+                type="text"
+                placeholder="Votre nom complet"
+                required
+            >
+
+            <small class="error" id="name-error"></small>
+
+            <label for="email">Adresse e-mail</label>
+
+            <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="nom@exemple.com"
+                required
+            >
+
+            <small class="error" id="email-error"></small>
+
+            <label for="subject">Objet</label>
+
+            <select id="subject" name="subject" required>
+
+                <option value="">Choisissez un objet</option>
+
+                <option>Demande d'information</option>
+                <option>Stage</option>
+                <option>Projet / Collaboration</option>
+                <option>Autre</option>
+
+            </select>
+
+            <small class="error" id="subject-error"></small>
+
+            <label for="message">Votre message</label>
+
+            <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Écrivez votre message..."
+                required
+            ></textarea>
+
+            <small class="error" id="message-error"></small>
+
+            <button class="button button-primary submit-button"
+                    type="submit">
+                Envoyer le message ↗
+            </button>
+
+            <p class="form-feedback"
+               id="form-feedback"
+               role="status">
+            </p>
+
+            <p class="form-disclaimer">
+                Formulaire de démonstration :
+                les informations sont vérifiées dans le navigateur.
+            </p>
+
+        </form>
+
+    </div>
+
+</main>
+
+<footer class="site-footer">
+    <a class="logo" href="index.htm">MON<span>PORTFOLIO</span></a>
+    <p>© 2026 · baaka tassnim</p>
+    <a href="index.htm">Retour à l'accueil ↑</a>
+</footer>
+
+</body>
+</html>
